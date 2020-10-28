@@ -11,6 +11,7 @@ The Great Hunger is a bizarre creature, residing in the Desert and has very unus
 * Stores enchantments of items thrown into its mouth (minus curses), while consuming the item
 > If given two enchants that are each at their maximum level, it will combine these to make an enchant 1 level higher than the maximum (Ex. 2 Sharpness 5 books combine to a stored Sharpness 6 level, but you can not go above Sharpness 6)
 * Will apply all stored enchants to any enchantable item thrown into its mouth (any enchantment can be applied to any enchantable item), and this causes the item to no longer be modified by any Great Hunger mob
+> This works with enchantments that cannot be normally combined, such as Mending and Infinity on a bow
 * Will deal a lot of damage and chase any entity that falls into it's mouth
 
 ### Drops
