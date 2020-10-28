@@ -2,7 +2,7 @@
 
 Original Description: This is a master Blaze, with body parts, [that] look like shields, used to defend itself. The Hovering Inferno spawns with a group of blazes as a random encounter in the Nether. It has a shockwave attack that is very dangerous and you will definitely need some flame protection to defeat this mob. You should vote for Mob D, because it would make the Nether even more scary and exciting.
 
-# Hovering Inferno
+# The Hovering Inferno
 ### Overview
 The Hovering Inferno is a blaze-like mob but with more health and armor. It has a 10% chance to spawn alongside a group of blazes in the Nether Wastes biome (in 1.16) or in the general Nether (in 1.15).
 
