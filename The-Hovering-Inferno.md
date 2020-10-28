@@ -4,7 +4,7 @@ Original Description: This is a master Blaze, with body parts, [that] look like 
 
 # The Hovering Inferno
 ### Overview
-The Hovering Inferno is a blaze-like mob but with more health and armor. It has a 10% chance to spawn alongside a group of blazes in the Nether Wastes biome (in 1.16) or in the general Nether (in 1.15).
+The Hovering Inferno is a blaze-like mob but with more health and armor. It has a 20% chance to spawn alongside a group of blazes in the Nether Wastes biome (in 1.16) or in the general Nether (in 1.15).
 
 ### Abilities
 * Send out waves of fireballs in all directions
