@@ -13,7 +13,8 @@ The Hovering Inferno is a blaze-like mob but with more health and armor. It has 
 
 ### Drops
 * Drops 1-3 Blaze Rods (Affected by Looting)
-* Very small chance (2.5%, **temporary**) to drop an Inferno Helmet, granting infinite Fire Resistance when worn but offers no armor value (Affected by Looting, +2.5% per lvl)
+* 12.5% chance to drop a "Shattered Blaze Piece". This can be used to craft an "Inferno Shield Part", which combined with a normal Shield in a Smithing Table grants an "Inferno Shield"
+* Very small chance (2.5%; affected by Looting, +2.5% per level [MAY CHANGE]) to drop an Inferno Helmet which offers no armor value, but when the user wearing it is set on fire, they receive a tick or two of fire damage until granted 10 seconds of Fire Resistance
 
 ![](https://i.ibb.co/5hf8MCF/2020-10-25-13-45-56.png)
 Hovering Inferno In-Game (Beta Textures)
