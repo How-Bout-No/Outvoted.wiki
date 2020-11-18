@@ -14,5 +14,5 @@ The Great Hunger is a bizarre creature, residing in the Desert and has very unus
 * Will deal a lot of damage and chase any entity that falls into its mouth
 
 ### Drops
-* TBD
-> Possibly an item that will reset repair costs (_Too Expensive!_ messages in an anvil)
+* Experience Bottle
+* Void Heart which resets the repair cost on any item when crafted with it
