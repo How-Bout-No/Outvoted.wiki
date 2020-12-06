@@ -2,7 +2,7 @@
 
 Original Description: This cute-looking mob has a huge mouth and a great appetite for enchanting powers. It will open its huge jaw and sink into the ground where it camouflages itself. Any mobs or items that fall into its mouth will be consumed. You should vote for this mob because it has some interesting enchanting powers. Maybe you can even use these abilities to your own advantage? To add or remove enchantments from your own items.
 
-# The Great Hunger
+# The Great Hunger (or just Hunger)
 ### Overview
 The Great Hunger is a bizarre creature, residing in the Desert and has very unusual enchanting powers. It can burrow into soft materials such as dirt or sand and sticks its mouth just above the ground like a bear trap, waiting for any mob or item to fall in.
 
