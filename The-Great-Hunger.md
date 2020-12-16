@@ -9,7 +9,7 @@ The Great Hunger is a bizarre creature, residing in the Desert and has very unus
 ### Abilities (Everything here may be very complex and convoluted)
 * Stores enchantments of items thrown into its mouth (removes curses), while consuming the item
 > If given two enchants that are each at their maximum level, it will combine these to make an enchant 1 level higher than the maximum. Only 1 "overenchant" can be applied per item (Ex. Can not have both Protection 5 and Unbreaking 4 on an armor piece.) In the case of protection enchants, only 1 of each type can be applied per armor piece. This does not apply to weapons/tools. (Ex. Blast Prot and Fire Prot can not be combined, but Sharpness and Smite can [MAY CHANGE])
-* Will apply all stored enchants to any enchantable item thrown into its mouth (any enchantment can be applied to any enchantable item), and this causes the item to no longer be modified by any Great Hunger mob. You can still use it in an anvil and a grindstone without issues
+* Will apply all stored enchants to any enchantable item thrown into its mouth (any enchantment can be applied to any enchantable item, and the item must not already have any enchantments on it), and this causes the item to no longer be modified by any Great Hunger mob. You can still use it in an anvil and a grindstone without issues
 > This works with enchantments that cannot be normally combined on items that are not armor, such as Mending and Infinity on a bow
 * Will deal a lot of damage and chase any entity that falls into its mouth
 
