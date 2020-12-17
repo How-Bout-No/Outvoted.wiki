@@ -17,3 +17,6 @@ The Great Hunger is a bizarre creature, residing in Deserts and Swamps and has v
 ### Drops
 * Experience Bottle
 * Void Heart which resets the repair cost on any item when crafted with it
+
+![](https://i.ibb.co/2tGwhBK/examplevoidheartrecipe.png)
+Example Usage for the Void Heart (This will work with any item that has durability)
