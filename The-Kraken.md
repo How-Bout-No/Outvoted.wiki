@@ -14,3 +14,9 @@ The Kraken is a terrifying squid-like mob that patrols the deep oceans. It will 
 
 ### Drops
 * Kraken Tooth (used to craft a Trident)
+
+![](https://i.ibb.co/zQr3Fps/prismarinecrafting.png)
+Prismarine Rod Recipe
+
+![](https://i.ibb.co/T81QkFc/tridentcrafting.png)
+Trident Recipe
