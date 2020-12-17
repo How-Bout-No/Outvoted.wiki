@@ -9,7 +9,7 @@ The Great Hunger is a bizarre creature, residing in Deserts and Swamps and has v
 ### Basic Abilities
 * Consumes items thrown into its mouth and stores the enchantments
 * Will apply all stored enchantments to an enchantable item that is thrown into its mouth and has no enchantments already
-* Can combine enchantments like Mending and Infinity
+* Can combine enchantments like Mending and Infinity, but not different types of Protection
 * Can combine 2 max level enchantments to create an enchantment 1 level above maximum. Can not go any higher
 
 ### Abilities In More Detail (Everything here may be very complex and convoluted, and should probably be reworded)
