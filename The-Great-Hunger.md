@@ -6,7 +6,7 @@ Original Description: This cute-looking mob has a huge mouth and a great appetit
 ### Overview
 The Great Hunger is a bizarre creature, residing in Deserts and Swamps and has very unusual and complex enchanting powers. It can burrow into soft materials such as dirt or sand and sticks its mouth just above the ground like a bear trap, waiting for any mob or item to fall in.
 
-### Basic Abilities
+### Abilities Summarized
 * Consumes items thrown into its mouth and stores the enchantments
 * Will apply all stored enchantments to an enchantable item that is thrown into its mouth and has no enchantments already
 * Can combine enchantments like Mending and Infinity, but not different types of Protection
