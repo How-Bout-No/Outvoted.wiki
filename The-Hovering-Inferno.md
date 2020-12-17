@@ -19,3 +19,9 @@ The Hovering Inferno is a blaze-like mob but with more health and armor. It has 
 
 ![](https://i.ibb.co/5hf8MCF/2020-10-25-13-45-56.png)
 Hovering Inferno In-Game (Early Textures)
+
+![](https://i.ibb.co/n0xNB4Z/shieldpartcrafting.png)
+Inferno Shield Part Recipe
+
+![](https://i.ibb.co/59cM80L/shieldcrafting.png)
+Inferno Shield Recipe
