@@ -8,7 +8,7 @@ The Kraken is a terrifying squid-like mob that patrols the deep oceans. It will 
 
 ### Abilities
 * Chases player in water or in boats
-* Only chases if players enter its "home" area
+* Only chases if players enter its "home" area (96 block radius from its spawn)
 * Breaks boats and pulls players to the bottom of the water
 * Deals small amounts of damage over time which also speeds up drowning (water breathing won't save you, and will in fact hurt you more!)
 
