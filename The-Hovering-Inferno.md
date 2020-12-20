@@ -17,6 +17,8 @@ The Hovering Inferno is a blaze-like mob but with more health and armor. It has 
 * Very small chance (5%; +2.5% per Looting level) to drop an Inferno Helmet which offers some armor value, and when worn grants "infinite" fire resistance. However, the catch is that every second the player is on fire, it consumes 1 durability, and consumes 1 additional durability every 15 seconds. The helmet can not be enchanted via an enchanting table but can be used at an anvil. All enchantments can be applied with the exception of Mending.
 > For example, after a straight minute on fire it will start to take 5 durability/second, so don't just sit in lava if you want the helmet to last.
 
+***
+
 ![](https://i.ibb.co/5hf8MCF/2020-10-25-13-45-56.png)
 Hovering Inferno In-Game (Early Textures)
 
