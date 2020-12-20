@@ -10,9 +10,9 @@ The Great Hunger is a bizarre creature, residing in Deserts and Swamps and has v
 * Consumes items thrown into its mouth and stores the enchantments
 * Will apply all stored enchantments to an enchantable item that is thrown into its mouth and has no enchantments already
 * Can combine enchantments like Mending and Infinity, but not different types of Protection
-* Can combine 2 max level enchantments to create an enchantment 1 level above maximum. Can not go any higher, and can not have multiple "overenchants" on a single item; only works on enchantments that have multiple levels, so Infinity II isn't any better than Infinity on its own.
-* ANY item that goes into the Hunger's mouth and comes out will never be able to be used in any Hunger again, but can still be modified with a grindstone or anvil
-* Will deal a lot of damage and chase any entity that falls into its mouth
+* Can combine 2 max level enchantments to create an enchantment 1 level above maximum. Can not go any higher, and can not have multiple "overenchants" on a single item. Only works on enchantments that have multiple levels, so Infinity II doesn't behave differently.
+* Any item that was enchanted using a Hugner will never be able to be used in any Hunger again, but can still be modified with a grindstone or anvil
+* Will deal a lot of damage to and chase any entity that falls into its mouth
 
 ### Drops
 * Experience Bottle
