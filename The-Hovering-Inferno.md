@@ -7,9 +7,9 @@ Original Description: This is a master Blaze, with body parts, [that] look like 
 The Hovering Inferno is a blaze-like mob but with more health and armor. It has a very low chance to spawn in the Nether accompanied by a group of Blazes whose size is dependent on difficulty, 2-3 on Easy, 3-4 on Normal, and 4-5 on Hard. It also has a 10% chance to spawn out of a Blaze Spawner.
 
 ### Abilities
-* Send out waves of fireballs in all directions
-* Knock back players away that get too close
-* Can put up its shields to become invulnerable to damage
+* Send out waves of fireballs in all directions, which scales depending on the health
+* Knockback players away that get too close
+* Can put up its shields to become invulnerable to damage, which can be disabled with a fully charged critical axe hit
 
 ### Drops
 * Drops 1-3 Blaze Rods (Affected by Looting)
